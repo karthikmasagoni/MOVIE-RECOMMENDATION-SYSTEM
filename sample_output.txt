@@ -1,0 +1,19 @@
+Selected Movie: 
+                Avatar:Fire And Ash
+
+Recommended Movies:
+                   1.Coolie
+                   2.thamma
+                   3.Mahavatar Narsihma
+                   4.Chhaava
+                   5.Champion
+
+
+description:
+This is a sample output of the Movie Recommendation System built using Python,Pandas,NumPy,Scikit-Learn, and Streamlit.
+The recommendation are based on cosine similarity between movies using user ratings
+
+
+Screenshot References:
+
+See the screenshot for the app UI: output.png
